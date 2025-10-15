@@ -1,0 +1,18 @@
+<?xml version="1.0"?>
+<package version="3.0" xml:lang="en" xmlns="http://www.idpf.org/2007/opf" unique-identifier="uid">
+	<metadata xmlns:dc="http://purl.org/dc/elements/1.1/">
+		<dc:identifier id="uid"></dc:identifier>
+		<dc:title></dc:title>
+		<dc:creator></dc:creator>
+		<dc:language></dc:language>
+		<meta property="dcterms:modified"></meta>
+	</metadata>
+	<manifest>
+		<item href="chapter-1.xhtml" id="ch1" media-type="application/xhtml+xml" />
+		<item href="nav.xhtml" id="nav" media-type="application/xhtml+xml" properties="nav" />
+		<item href="css/core.css" id="css" media-type="text/css" />
+	</manifest>
+	<spine>
+		<itemref idref="ch1" />
+	</spine>
+</package>
